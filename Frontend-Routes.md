@@ -24,8 +24,8 @@ These routes will be defined in App and will render certain components between N
   * RestarauntShow
     * ReviewCreateForm
     * ReviewIndex
-    * campgrounds component will render the review form
-    * campgrounds component will show index of reviews
+    * restaurant component will render the review form
+    * restaurant component will show index of reviews
 
 
 
