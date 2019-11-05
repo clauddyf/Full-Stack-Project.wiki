@@ -1,2 +1,2 @@
 **HTML**
-* GET / StaticPagesController
+* GET /  StaticPagesController#root
