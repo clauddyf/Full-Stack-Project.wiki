@@ -19,7 +19,6 @@
    * restaurant show will render the reviews index
 
 **Reservations**
-* GET /api/reservations - reservations index
 * POST /api/reservations - reserve a table
 * PATCH /api/reservations/:id - reservations edit
 * DELETE /api/reservations/:id - cancel reservations
