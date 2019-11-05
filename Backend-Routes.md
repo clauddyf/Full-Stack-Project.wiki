@@ -7,6 +7,8 @@
 * POST /api/users - allows users to sign up
 * GET /api/users/:id - shows current users shows page
    * user show page will have show,create,update, and delete for bookings
+//shows res index as well
+
 
 **session**
 * POST /api/session -login user
