@@ -17,6 +17,7 @@
 * GET /api/restaurants/:id -restaurant show
    * restaurant show will render review form 
    * restaurant show will render the reviews index
+
 **Reservations**
 * GET /api/reservations - reservations index
 * POST /api/reservations - reserve a table
