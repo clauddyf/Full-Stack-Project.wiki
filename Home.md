@@ -1,1 +1,1 @@
-Welcome to the Full-Stack-Project wiki!
+Welcome to the GimmeATable wiki!
