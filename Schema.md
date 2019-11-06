@@ -25,12 +25,17 @@
 |-------------	        |-----------	        |-----------------	|
 | **Column Name** 	| **Data Type** 	| **Details**       	|
 | `id`                  | integer               | not null              |
-| `overview`  	        | body      	        | not null        	|
-| `first_name`          | string                | not null              |
 | `location`            | string                | not null              |
 | `num_of_reviews`      | integer               | not null              |
 | `review_id`           | integer               | not null              |
 | `description`         | text                  | not null              |
+| `rating`              | integer               | not null              |
+| `cuisine_type`        | string                | not null              |
+
+* `review_id` references reviews
+* `has_many` reviews
+* `has_many` reservations
+* `location` is the area the restaurant belongs to
 
 
 **reservations**
