@@ -22,6 +22,26 @@
 | `twitter`   	        | string    	        | not null,unique 	|
 
 
+**Reservations**
+
+| Column name   	| Data type 	| Details                      	|
+|---------------	|-----------	|------------------------------	|
+| `id`            	| integer   	| not null,primary key         	|
+| `restaurant_id` 	| integer   	| not null,indexed,foreign key 	|
+| `user_id`       	| integer   	| not null,indexed,foreign key 	|
+| `party_size`    	| integer   	| not null                     	|
+| `date`          	| datetime  	| not null                     	|
+| `created_at`    	| datetime  	| not null                     	|
+| `updated_at`    	| datetime  	| not null                     	|
+
+* `restaurant_id` references restaurants
+* `user_id` references users
+* index on `user_id`
+* index on `restaurant_id`
+* `belongs_to` restaurant
+* `belongs_to` user
+
+
 **Reviews**
 
 | Reviews         	|           	|          	|
