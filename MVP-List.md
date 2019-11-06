@@ -12,9 +12,13 @@
    * users can search for restaurants to book
    * displays information about the restaurant(location,price range,ratings, reviews,etc.)
 
-4. **Reviews**
+4. **Reservations**
+   * logged in user can make a reservations
+   * can create,destroy,update,and destroy reservations
+
+5. **Reviews**
    * logged in users can leave a review
-   * the number of reviews a restaurant has
+   * the number of reviews a restaurant has 
 
 6. **Search Location,Restaurants,Cuisine**
    * guest can search for restaurants by cuisine, name, or location
