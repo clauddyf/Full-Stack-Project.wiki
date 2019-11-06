@@ -16,7 +16,7 @@
    * logged in users can leave a review
    * the number of reviews a restaurant has
 
-6. **Search Location,Restaurants,Cuisine
-   *guest can search for restaurants by cuisine, name, or location
+6. **Search Location,Restaurants,Cuisine**
+   * guest can search for restaurants by cuisine, name, or location
 
 7. **Production README** 
