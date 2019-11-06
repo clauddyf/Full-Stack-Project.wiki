@@ -10,4 +10,13 @@
 
 3. **Restaurants**
    * users can search for restaurants to book
-   * displays information about the restaurant(location,pricerange,ratings, reviews,etc.)
+   * displays information about the restaurant(location,price range,ratings, reviews,etc.)
+
+4. **Reviews**
+   * logged in users can leave a review
+   * the number of reviews a restaurant has
+
+6. **Search Location,Restaurants,Cuisine
+   *guest can search for restaurants by cuisine, name, or location
+
+7. **Production README** 
