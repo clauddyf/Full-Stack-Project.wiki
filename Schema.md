@@ -1,4 +1,4 @@
-**Users**
+**users**
 
 
 | Users          	|           	|                          	|
@@ -9,20 +9,31 @@
 | `session_token`   	| string    	| not null, indexed,unique 	|
 | `id`              	| integer   	| not null, primary key    	|
 | `username`            | string        | not null, indexed,unique      |
+| `first_name`          | string        | not null                      |
+| `last_name`           | string        | not null                      |
+| `city`                | integer       | not null                      |
+
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* has_many reviews
+* has_one reservations
 
 
-
-**Restaurant**
+**restaurant**
 
 | Restaurant  	        |           	        |                 	|
 |-------------	        |-----------	        |-----------------	|
 | **Column Name** 	| **Data Type** 	| **Details**       	|
+| `id`                  | integer               | not null              |
 | `overview`  	        | body      	        | not null        	|
-| `menu`      	        | string    	        | not null        	|
-| `twitter`   	        | string    	        | not null,unique 	|
+| `first_name`          | string                | not null              |
+| `location`            | string                | not null              |
+| `num_of_reviews`      | integer               | not null              |
+| `review_id`           | integer               | not null              |
+| `description`         | text                  | not null              |
 
 
-**Reservations**
+**reservations**
 
 | Column name   	| Data type 	| Details                      	|
 |---------------	|-----------	|------------------------------	|
@@ -42,13 +53,22 @@
 * `belongs_to` user
 
 
-**Reviews**
+**reviews**
 
-| Reviews         	|           	|          	|
-|-----------------	|-----------	|----------	|
-| **Column Name**     	| **Data Type** | **Details**  	|
-| `comment`       	| body      	| not null 	|
-| `user_id`       	| integer   	| not null 	|
-| `restaurant_id` 	| integer   	| not null 	|
+| Column name   	| Data type 	| Details                      	|
+|---------------	|-----------	|------------------------------	|
+| id            	| integer   	| not null,primary key         	|
+| restaurant_id 	| integer   	| not null,indexed,foreign key 	|
+| user_id       	| integer   	| not null,indexed,foreign key 	|
+| comment       	| test      	| not null                     	|
+| rating        	| integer   	| not null                     	|
+| created_at    	| datetime  	| not null                     	|
+| updated_at    	| datetime  	| not null                     	|
 
+* `user_id` references `users`
+* `restaurant_id` references restaurants
+* index on `user_id`
+* index on `restaurant_id`
+* `belongs_to` restaurant
+* `belongs_to` user
 
